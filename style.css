@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0b0f1a;
+  color: #fff;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.page.active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  width: 160px;
+  margin-bottom: 20px;
+}
+
+.phone-mockup img {
+  width: 220px;
+  animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.features {
+  margin: 20px 0;
+}
+
+button {
+  padding: 14px 28px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+}
+
+.loading-box {
+  text-align: center;
+}
+
+.progress-bar {
+  width: 260px;
+  height: 8px;
+  background: #222;
+  margin: 10px auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar div {
+  height: 100%;
+  width: 0;
+  background: #3b82f6;
+}
+
+.card {
+  max-width: 420px;
+  background: #111827;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.passport {
+  width: 100px;
+  border-radius: 6px;
+}
+
+.status.success {
+  color: #22c55e;
+}
+.status.pending {
+  color: #facc15;
+}
+
+.alert {
+  background: #1f2933;
+  padding: 12px;
+  border-left: 4px solid #f97316;
+  margin: 15px 0;
+}
+
+.progress-bar.small {
+  width: 100%;
+}
+
+.progress-bar .half {
+  width: 45%;
+  height: 100%;
+  background: #facc15;
+}
+
+.invoice img {
+  width: 80px;
+}
+
+.convert {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.bank img {
+  width: 40px;
+  vertical-align: middle;
+}

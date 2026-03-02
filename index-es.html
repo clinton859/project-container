@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Safepal Innovation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- INTRO / LANDING -->
+    <section id="intro" class="page active">
+      <div class="intro-content">
+        <img src="assets/logo.png" class="logo" alt="Safepal Innovation" />
+        <div class="phone-mockup">
+          <img src="assets/phone-dashboard.png" alt="Dashboard Preview" />
+        </div>
+
+        <div class="features">
+          <h2>Safepal Innovation</h2>
+          <ul>
+            <li>✓ Plataforma confiable y legal</li>
+            <li>✓ Clave de encriptación de 12 palabras</li>
+            <li>✓ Procesamiento de transacciones a bancos locales</li>
+            <li>✓ Cadenas habilitadas para minería USDT</li>
+          </ul>
+        </div>
+
+        <button id="proceedBtn">continuar</button>
+      </div>
+    </section>
+
+    <!-- LOADING -->
+    <section id="loading" class="page">
+      <div class="loading-box">
+        <p id="loadingText">procesando...</p>
+        <div class="progress-bar">
+          <div id="progress"></div>
+        </div>
+        <span id="percent">0%</span>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="page">
+      <div class="card">
+        <img src="assets/passport.jpg" class="passport" />
+        <h3>Juan Carlos Mejía Ortega</h3>
+        <p>Transacción procesada</p>
+        <p>Completado · Pendiente</p>
+
+        <div class="alert">
+          ⚠️
+          <p>
+            Los resultados de verificación fueron emitidos por la autoridad
+            internacional de procesamiento (Banco de Occidente). Se requiere una
+            actualización única de la cuenta debido a la ausencia de un depósito
+            previo de activos digitales internacionales. La actualización es
+            obligatoria antes de la liberación de fondos al banco local.
+          </p>
+        </div>
+
+        <div class="update">
+          <p>Progreso de Actualización de Cuenta</p>
+          <div class="progress-bar small">
+            <div class="half"></div>
+          </div>
+          <p class="fee">
+            Actualización pendiente debido a la tarifa obligatoria de
+            actualización (6,621 HNL)
+          </p>
+        </div>
+
+        <div class="invoice">
+          <h4>Portafolio CoinMarketCap</h4>
+          <p>Usuario: @juancarlos</p>
+          <p>Referencia: GAOPGB710W</p>
+
+          <div class="balance">
+            <img src="assets/balance.png" />
+            <button class="convert">Convertir a HNL: 189,814</button>
+          </div>
+
+          <div class="bank">
+            <img src="assets/occidente.png" />
+            <strong>Banco de Occidente</strong>
+            <p>Account No: 21-103-026240-0</p>
+            <p>Account Name: Juan Carlos Mejía Ortega</p>
+          </div>
+        </div>
+
+        <p class="final">
+          Transaction update process: <strong>Pending</strong>
+        </p>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
